@@ -307,6 +307,17 @@ hermes plugins validate . --install-deps
 hermes plugins doctor . --ci
 ```
 
+## Release notes
+
+### v1.1.0
+
+The release pinned by the Hermes plugin catalog (signed, immutable tag).
+
+- **Security:** the local daemon executes only the command it classified, so an approved action cannot be swapped for a different one.
+- Includes the initial 1.0.0 release: paired "remote brain, local hands" execution, policy checks and an audit trail.
+
+All releases: [github.com/rkfshakti/hermes-sidecar/releases](https://github.com/rkfshakti/hermes-sidecar/releases)
+
 ## Hackathon
 
 Built for the [Hermes Agent Plugin Hackathon](https://x.com/NousResearch/status/2118094256438936062).
